@@ -8,8 +8,8 @@ export default {
     outDir: 'docs',
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        diagram: resolve(__dirname, 'diagram.html'),
+        main: resolve(import.meta.dirname, 'index.html'),
+        diagram: resolve(import.meta.dirname, 'diagram.html'),
       },
     },
   },
